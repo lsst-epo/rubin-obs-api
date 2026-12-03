@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "e1aa7380e71973d5536774851a07185b",
+    "content-hash": "4149af25b0f8047c492db2c32eede667",
     "packages": [
         {
             "name": "abraham/twitteroauth",
@@ -6898,6 +6898,37 @@
             "description": "Loads and dumps YAML files",
             "homepage": "https://symfony.com",
             "time": "2024-09-25T14:11:13+00:00"
+        },
+        {
+            "name": "teamnovu/craft-publisher",
+            "version": "3.0.1",
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/neustadt-swiss/craft-publisher/zipball/fe9a8e6c8509d86b4381394fbd6a79b969ddc41c",
+                "reference": "fe9a8e6c8509d86b4381394fbd6a79b969ddc41c",
+                "shasum": ""
+            },
+            "require": {
+                "craftcms/cms": "^4.0.0"
+            },
+            "type": "craft-plugin",
+            "extra": {
+                "handle": "publisher-x",
+                "name": "Publisher X",
+                "schemaVersion": "2.0.6",
+                "developer": "Gold Interactive",
+                "developerUrl": "http://goldinteractive.ch",
+                "class": "goldinteractive\\publisher\\Publisher"
+            },
+            "autoload": {
+                "psr-4": {
+                    "goldinteractive\\publisher\\": "src/"
+                }
+            },
+            "license": [
+                "MIT"
+            ],
+            "time": "2023-04-17T08:50:59+00:00"
         },
         {
             "name": "theiconic/name-parser",
